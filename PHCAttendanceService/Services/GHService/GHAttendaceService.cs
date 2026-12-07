@@ -81,7 +81,7 @@ public class GHAttendaceService
             {
                 Id = log.LogId,
                 EmpId = log.EmpId,
-                AccessDateTime = log.AccessDateTime.ToString("yyyy-MM-dd HH:mm:ss.fffffff", CultureInfo.InvariantCulture),
+                AccessDateTime = log.AccessDateTime.ToString("yyyy-MM-dd'T'HH:mm:ss", CultureInfo.InvariantCulture),
                 AccessDate = log.AccessDate?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture),
                 AccessTime = log.AccessTime?.ToString("HH:mm:ss.fffffff", CultureInfo.InvariantCulture),
                 DevName = log.DevName,
